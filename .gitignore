@@ -1,0 +1,17 @@
+# Entorno XAMPP / PHP
+*.log
+*.sql
+*.sqlite
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Configuración local de IDE / editores
+.vscode/
+.idea/
+*.code-workspace
+
+# Claude Code
+.claude/
